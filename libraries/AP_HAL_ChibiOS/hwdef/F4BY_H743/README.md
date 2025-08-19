@@ -3,9 +3,9 @@
 F4BY_H743
 =========
 
-The XYZ autopilot is manufactured by `F4BY Team <https://f4by.com>`__
+The F4BY_H743 autopilot is manufactured by `F4BY Team <https://f4by.com>`__
 
-![XYZ](F4BY_H743_board_image.png)
+![F4BY_H743](F4BY_H743_board_image.png)
 
 
 
