@@ -138,8 +138,8 @@ void Copter::rotate_body_frame_to_NE(float &x, float &y)
 // rotate vector from vehicle's perspective to North-East frame
 void Copter::rotate_body_frame_to_NE(postype_t &x, postype_t &y)
 {
-    float ne_x = x * ahrs.cos_yaw() - y * ahrs.sin_yaw();
-    float ne_y = x * ahrs.sin_yaw() + y * ahrs.cos_yaw();
+    postype_t ne_x = x * ahrs.cos_yaw() - y * ahrs.sin_yaw();
+    postype_t ne_y = x * ahrs.sin_yaw() + y * ahrs.cos_yaw();
     x = ne_x;
     y = ne_y;
 }
